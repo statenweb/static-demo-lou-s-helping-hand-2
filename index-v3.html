@@ -1,0 +1,867 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lou's Helping Hand Foundation</title>
+    <meta name="description" content="Serving Staten Island families">
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="./output.css">
+</head>
+<body class="font-body bg-white">
+    <!-- Navigation -->
+    <nav class="fixed w-full bg-white shadow-lg z-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex items-center">
+                    <img src="logo.png" alt="Lou's Helping Hand Foundation" class="h-14 w-auto">
+                </div>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="text-gray-700 hover:text-primary font-semibold">Home</a>
+                    <a href="#about" class="text-gray-700 hover:text-primary font-semibold">About</a>
+                    <a href="#programs" class="text-gray-700 hover:text-primary font-semibold">Programs</a>
+                    <a href="#contact" class="text-gray-700 hover:text-primary font-semibold">Contact</a>
+                    <button class="bg-accent text-white px-6 py-2 rounded-full font-semibold hover:bg-orange-600 transition-colors">
+                        Donate Now
+                    </button>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-button" class="md:hidden text-gray-700">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+            
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden md:hidden pb-6">
+                <div class="flex flex-col space-y-4">
+                    <a href="#home" class="text-gray-700 font-semibold py-2">Home</a>
+                    <a href="#about" class="text-gray-700 font-semibold py-2">About</a>
+                    <a href="#programs" class="text-gray-700 font-semibold py-2">Programs</a>
+                    <a href="#contact" class="text-gray-700 font-semibold py-2">Contact</a>
+                    <button class="bg-accent text-white px-6 py-3 rounded-full font-semibold mt-4">
+                        Donate Now
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section - Asymmetric Floating Card -->
+    <section id="home" class="relative min-h-screen bg-gray-900 overflow-hidden">
+        <div class="absolute inset-0">
+            <img src="hero-v3.jpg" alt="Community support" class="w-full h-full object-cover opacity-40">
+        </div>
+        
+        <div class="relative max-w-7xl mx-auto px-6 py-32">
+            <div class="grid lg:grid-cols-12 gap-12 items-center min-h-[70vh]">
+                <!-- Main Content - Left Side -->
+                <div class="lg:col-span-7 text-white">
+                    <div class="mb-8">
+                        <span class="inline-block bg-accent text-white px-4 py-2 rounded-full text-sm font-semibold mb-6">
+                            Staten Island Community Support
+                        </span>
+                        <h1 class="font-heading text-5xl lg:text-7xl font-bold mb-6 leading-tight">
+                            Building
+                            <span class="text-accent">Hope</span>
+                            in Our Community
+                        </h1>
+                        <p class="text-xl text-gray-300 mb-8 max-w-2xl">
+                            Supporting Our Staten Island Community by keeping kids off the streets and serving underprivileged families with essential resources and opportunities.
+                        </p>
+                    </div>
+                    
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <button class="bg-primary text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-blue-700 transition-all transform hover:scale-105">
+                            <i class="fas fa-heart mr-2"></i>
+                            Get Involved
+                        </button>
+                        <button class="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-white hover:text-gray-900 transition-all">
+                            <i class="fas fa-play mr-2"></i>
+                            Our Story
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Floating Card - Right Side -->
+                <div class="lg:col-span-5">
+                    <div class="bg-white rounded-3xl p-8 shadow-2xl transform rotate-2 hover:rotate-0 transition-transform duration-300">
+                        <div class="text-center mb-6">
+                            <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center mx-auto mb-4">
+                                <i class="fas fa-hands-helping text-white text-2xl"></i>
+                            </div>
+                            <h3 class="font-heading text-2xl font-bold text-gray-900 mb-3">Join Our Mission</h3>
+                            <p class="text-gray-600">Be part of something bigger. Help us create lasting change in Staten Island.</p>
+                        </div>
+                        
+                        <div class="space-y-4">
+                            <div class="flex items-center text-gray-700">
+                                <i class="fas fa-check-circle text-primary mr-3"></i>
+                                <span>Food pantry services</span>
+                            </div>
+                            <div class="flex items-center text-gray-700">
+                                <i class="fas fa-check-circle text-primary mr-3"></i>
+                                <span>Youth programs</span>
+                            </div>
+                            <div class="flex items-center text-gray-700">
+                                <i class="fas fa-check-circle text-primary mr-3"></i>
+                                <span>Community events</span>
+                            </div>
+                        </div>
+                        
+                        <button class="w-full bg-accent text-white py-3 rounded-lg font-semibold mt-6 hover:bg-orange-600 transition-colors">
+                            Learn More
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programs Section - Interactive Dashboard Preview -->
+    <section id="programs" class="py-20 bg-gray-100">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="font-heading text-4xl lg:text-5xl font-bold text-gray-900 mb-6">
+                    Our Impact Dashboard
+                </h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    See how we're making a difference in the Staten Island community through our comprehensive programs and initiatives.
+                </p>
+            </div>
+            
+            <!-- Dashboard Mockup -->
+            <div class="bg-white rounded-2xl shadow-2xl overflow-hidden">
+                <div class="bg-primary text-white p-6">
+                    <div class="flex items-center justify-between">
+                        <h3 class="font-heading text-2xl font-bold">Community Impact Center</h3>
+                        <div class="flex space-x-2">
+                            <div class="w-3 h-3 bg-red-400 rounded-full"></div>
+                            <div class="w-3 h-3 bg-yellow-400 rounded-full"></div>
+                            <div class="w-3 h-3 bg-green-400 rounded-full"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="p-8">
+                    <div class="grid lg:grid-cols-4 gap-6 mb-12">
+                        <!-- Stat Cards with Callouts -->
+                        <div class="relative">
+                            <div class="bg-blue-50 border-l-4 border-primary p-6 rounded-lg">
+                                <div class="flex items-center justify-between">
+                                    <div>
+                                        <p class="text-sm font-semibold text-gray-600 uppercase tracking-wide">Families Served</p>
+                                        <p class="text-3xl font-bold text-primary">2,500+</p>
+                                    </div>
+                                    <i class="fas fa-home text-primary text-3xl"></i>
+                                </div>
+                            </div>
+                            <!-- Callout -->
+                            <div class="absolute -top-4 -right-4 bg-accent text-white px-3 py-1 rounded-full text-sm font-semibold shadow-lg">
+                                <i class="fas fa-arrow-up mr-1"></i>
+                                +15% this year
+                            </div>
+                        </div>
+                        
+                        <div class="relative">
+                            <div class="bg-green-50 border-l-4 border-green-600 p-6 rounded-lg">
+                                <div class="flex items-center justify-between">
+                                    <div>
+                                        <p class="text-sm font-semibold text-gray-600 uppercase tracking-wide">Meals Provided</p>
+                                        <p class="text-3xl font-bold text-green-600">15,000+</p>
+                                    </div>
+                                    <i class="fas fa-utensils text-green-600 text-3xl"></i>
+                                </div>
+                            </div>
+                            <!-- Highlighted Section -->
+                            <div class="absolute inset-0 border-2 border-accent rounded-lg pointer-events-none"></div>
+                        </div>
+                        
+                        <div class="bg-purple-50 border-l-4 border-purple-600 p-6 rounded-lg">
+                            <div class="flex items-center justify-between">
+                                <div>
+                                    <p class="text-sm font-semibold text-gray-600 uppercase tracking-wide">Youth Programs</p>
+                                    <p class="text-3xl font-bold text-purple-600">8</p>
+                                </div>
+                                <i class="fas fa-users text-purple-600 text-3xl"></i>
+                            </div>
+                        </div>
+                        
+                        <div class="bg-orange-50 border-l-4 border-accent p-6 rounded-lg">
+                            <div class="flex items-center justify-between">
+                                <div>
+                                    <p class="text-sm font-semibold text-gray-600 uppercase tracking-wide">Volunteers</p>
+                                    <p class="text-3xl font-bold text-accent">150+</p>
+                                </div>
+                                <i class="fas fa-hands-helping text-accent text-3xl"></i>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Program Features -->
+                    <div class="grid lg:grid-cols-2 gap-8">
+                        <div class="space-y-6">
+                            <div class="flex items-start space-x-4">
+                                <div class="w-12 h-12 bg-primary rounded-lg flex items-center justify-center flex-shrink-0">
+                                    <i class="fas fa-seedling text-white"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-heading text-xl font-bold text-gray-900 mb-2">Opportunity Creation</h4>
+                                    <p class="text-gray-600">Create access to opportunities for the less privileged through mentorship, job training, and educational support.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start space-x-4">
+                                <div class="w-12 h-12 bg-green-600 rounded-lg flex items-center justify-center flex-shrink-0">
+                                    <i class="fas fa-box-open text-white"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-heading text-xl font-bold text-gray-900 mb-2">Essential Items Distribution</h4>
+                                    <p class="text-gray-600">Organize essential items for homeless individuals near the ferry, providing dignity and basic necessities.</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="space-y-6">
+                            <div class="flex items-start space-x-4">
+                                <div class="w-12 h-12 bg-accent rounded-lg flex items-center justify-center flex-shrink-0">
+                                    <i class="fas fa-bread-slice text-white"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-heading text-xl font-bold text-gray-900 mb-2">Food Pantry Services</h4>
+                                    <p class="text-gray-600">Provide food pantry services to alleviate hunger in the community, ensuring no family goes without meals.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start space-x-4">
+                                <div class="w-12 h-12 bg-purple-600 rounded-lg flex items-center justify-center flex-shrink-0">
+                                    <i class="fas fa-calendar-alt text-white"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-heading text-xl font-bold text-gray-900 mb-2">Community Events</h4>
+                                    <p class="text-gray-600">Host community events like Easter egg hunts and fundraisers to bring families together and build connections.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h2 class="font-heading text-4xl lg:text-5xl font-bold text-gray-900 mb-6">
+                        Serving Staten Island
+                        <span class="text-primary">With Purpose</span>
+                    </h2>
+                    <p class="text-xl text-gray-600 mb-8">
+                        Lou's Helping Hand Foundation serves the Staten Island community by focusing on keeping kids off the streets and supporting underprivileged families. Through various programs and events, we work to create positive opportunities and provide essential resources to those who need them most.
+                    </p>
+                    
+                    <div class="space-y-4 mb-8">
+                        <div class="flex items-center">
+                            <i class="fas fa-heart text-primary mr-4 text-xl"></i>
+                            <span class="text-gray-700 font-semibold">Compassionate community support</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-hand-holding-heart text-primary mr-4 text-xl"></i>
+                            <span class="text-gray-700 font-semibold">Direct impact on families in need</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-users text-primary mr-4 text-xl"></i>
+                            <span class="text-gray-700 font-semibold">Building stronger communities together</span>
+                        </div>
+                    </div>
+                    
+                    <button class="bg-primary text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-blue-700 transition-colors">
+                        Learn More About Us
+                    </button>
+                </div>
+                
+                <div class="grid grid-cols-2 gap-6">
+                    <div class="space-y-6">
+                        <div class="bg-blue-50 p-6 rounded-xl">
+                            <div class="w-12 h-12 bg-primary rounded-lg flex items-center justify-center mb-4">
+                                <i class="fas fa-child text-white"></i>
+                            </div>
+                            <h4 class="font-heading font-bold text-gray-900 mb-2">Youth Focus</h4>
+                            <p class="text-gray-600 text-sm">Keeping kids off the streets through positive programs</p>
+                        </div>
+                        
+                        <div class="bg-green-50 p-6 rounded-xl">
+                            <div class="w-12 h-12 bg-green-600 rounded-lg flex items-center justify-center mb-4">
+                                <i class="fas fa-home text-white"></i>
+                            </div>
+                            <h4 class="font-heading font-bold text-gray-900 mb-2">Family Support</h4>
+                            <p class="text-gray-600 text-sm">Supporting underprivileged families with essential resources</p>
+                        </div>
+                    </div>
+                    
+                    <div class="space-y-6 pt-12">
+                        <div class="bg-orange-50 p-6 rounded-xl">
+                            <div class="w-12 h-12 bg-accent rounded-lg flex items-center justify-center mb-4">
+                                <i class="fas fa-hands text-white"></i>
+                            </div>
+                            <h4 class="font-heading font-bold text-gray-900 mb-2">Community Events</h4>
+                            <p class="text-gray-600 text-sm">Bringing families together through meaningful events</p>
+                        </div>
+                        
+                        <div class="bg-purple-50 p-6 rounded-xl">
+                            <div class="w-12 h-12 bg-purple-600 rounded-lg flex items-center justify-center mb-4">
+                                <i class="fas fa-heart text-white"></i>
+                            </div>
+                            <h4 class="font-heading font-bold text-gray-900 mb-2">Direct Impact</h4>
+                            <p class="text-gray-600 text-sm">Creating positive change in our local community</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section - Centered Minimal -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <div class="mb-12">
+                <img src="logo.png" alt="Lou's Helping Hand Foundation" class="h-20 w-auto mx-auto mb-8">
+            </div>
+            
+            <h2 class="font-heading text-4xl lg:text-6xl font-bold text-gray-900 mb-8">
+                Ready to Make a Difference?
+            </h2>
+            
+            <p class="text-xl text-gray-600 mb-12 max-w-2xl mx-auto leading-relaxed">
+                Join us in our mission to support Staten Island families and create positive opportunities for those who need them most. Every contribution makes a real difference.
+            </p>
+            
+            <button class="bg-accent text-white px-12 py-6 rounded-full font-bold text-xl hover:bg-orange-600 transition-all transform hover:scale-105 shadow-xl">
+                <i class="fas fa-heart mr-3"></i>
+                Get Involved Today
+            </button>
+        </div>
+    </section>
+
+    <!-- Footer - Brand-Centric Hero Footer -->
+    <footer class="bg-gray-900 text-white pt-20 pb-12">
+        <div class="max-w-7xl mx-auto px-6">
+            <!-- Large Brand Section -->
+            <div class="text-center mb-16">
+                <img src="logo.png" alt="Lou's Helping Hand Foundation" class="h-24 w-auto mx-auto mb-8">
+                <h2 class="font-heading text-5xl lg:text-7xl font-bold mb-6">
+                    Lou's Helping Hand
+                    <span class="text-accent block">Foundation</span>
+                </h2>
+                <p class="text-2xl text-gray-300 max-w-3xl mx-auto">
+                    Supporting Our Staten Island Community
+                </p>
+            </div>
+            
+            <!-- Footer Content -->
+            <div class="grid lg:grid-cols-4 gap-12 mb-12">
+                <div class="lg:col-span-2">
+                    <h3 class="font-heading text-2xl font-bold mb-6">Our Mission</h3>
+                    <p class="text-gray-300 text-lg leading-relaxed mb-6">
+                        We are dedicated to keeping kids off the streets and serving underprivileged families in the Staten Island community through comprehensive programs, essential resources, and community events.
+                    </p>
+                    <div class="flex space-x-6">
+                        <a href="#" class="w-12 h-12 bg-primary rounded-full flex items-center justify-center hover:bg-blue-700 transition-colors">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="w-12 h-12 bg-primary rounded-full flex items-center justify-center hover:bg-blue-700 transition-colors">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="w-12 h-12 bg-primary rounded-full flex items-center justify-center hover:bg-blue-700 transition-colors">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="w-12 h-12 bg-primary rounded-full flex items-center justify-center hover:bg-blue-700 transition-colors">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="font-heading text-xl font-bold mb-6">Quick Links</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#home" class="text-gray-300 hover:text-white transition-colors">Home</a></li>
+                        <li><a href="#about" class="text-gray-300 hover:text-white transition-colors">About Us</a></li>
+                        <li><a href="#programs" class="text-gray-300 hover:text-white transition-colors">Programs</a></li>
+                        <li><a href="#contact" class="text-gray-300 hover:text-white transition-colors">Contact</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition-colors">Volunteer</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-heading text-xl font-bold mb-6">Get Involved</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-gray-300 hover:text-white transition-colors">Donate</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition-colors">Volunteer</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition-colors">Events</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition-colors">Newsletter</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition-colors">Partner With Us</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Bottom Bar -->
+            <div class="border-t border-gray-700 pt-8 text-center">
+                <p class="text-gray-400">
+                    © 2024 Lou's Helping Hand Foundation. All rights reserved. | 
+                    <a href="#" class="hover:text-white transition-colors">Privacy Policy</a> | 
+                    <a href="#" class="hover:text-white transition-colors">Terms of Service</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Menu JavaScript -->
+    <script>
+    // Mobile menu toggle
+    document.addEventListener('DOMContentLoaded', function() {
+      const mobileMenuButton = document.getElementById('mobile-menu-button');
+      const mobileMenu = document.getElementById('mobile-menu');
+
+      if (mobileMenuButton && mobileMenu) {
+        mobileMenuButton.addEventListener('click', function() {
+          mobileMenu.classList.toggle('hidden');
+        });
+      }
+    });
+    </script>
+
+<!-- Version Switcher - Only visible when ?switcher is in URL -->
+<style>
+  .version-switcher-bubble {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    z-index: 99999;
+    display: none;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+
+  .version-switcher-bubble.active {
+    display: block;
+  }
+
+  /* Toggle button - chat bubble style */
+  .version-toggle-btn {
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 20px;
+    font-weight: 700;
+    transition: all 0.3s ease;
+    position: relative;
+  }
+
+  .version-toggle-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 6px 20px rgba(102, 126, 234, 0.6);
+  }
+
+  .version-toggle-btn:active {
+    transform: scale(0.95);
+  }
+
+  .version-badge {
+    position: absolute;
+    top: -4px;
+    right: -4px;
+    background: #ef4444;
+    color: white;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    font-weight: 600;
+    border: 2px solid white;
+  }
+
+  /* Panel */
+  .version-panel {
+    position: absolute;
+    bottom: 76px;
+    right: 0;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+    padding: 20px;
+    width: 280px;
+    opacity: 0;
+    transform: translateY(10px) scale(0.95);
+    pointer-events: none;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .version-panel.show {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    pointer-events: all;
+  }
+
+  .version-panel-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 16px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #e5e7eb;
+  }
+
+  .version-panel-title {
+    font-size: 16px;
+    font-weight: 600;
+    color: #1f2937;
+  }
+
+  .version-panel-close {
+    background: none;
+    border: none;
+    color: #6b7280;
+    cursor: pointer;
+    padding: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+    transition: all 0.2s;
+  }
+
+  .version-panel-close:hover {
+    background: #f3f4f6;
+    color: #1f2937;
+  }
+
+  .version-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: #6b7280;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 10px;
+  }
+
+  .version-buttons {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin-bottom: 16px;
+  }
+
+  .version-btn {
+    padding: 10px;
+    background: #f9fafb;
+    border: 2px solid #e5e7eb;
+    color: #1f2937;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .version-btn:hover {
+    background: #f3f4f6;
+    border-color: #d1d5db;
+    color: #1f2937;
+  }
+
+  .version-btn.active {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-color: #667eea;
+    color: white;
+  }
+
+  .version-divider {
+    height: 1px;
+    background: #e5e7eb;
+    margin: 16px 0;
+  }
+
+  .copy-url-btn {
+    width: 100%;
+    padding: 10px 16px;
+    background: #10b981;
+    border: none;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+  }
+
+  .copy-url-btn:hover {
+    background: #059669;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(16, 185, 129, 0.3);
+  }
+
+  .copy-url-btn:active {
+    transform: translateY(0);
+  }
+
+  .copy-url-btn.copied {
+    background: #3b82f6;
+  }
+
+  .copy-url-btn svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  /* Mobile responsive */
+  @media (max-width: 640px) {
+    .version-switcher-bubble {
+      bottom: 16px;
+      right: 16px;
+    }
+
+    .version-panel {
+      width: calc(100vw - 32px);
+      right: -8px;
+    }
+
+    .version-toggle-btn {
+      width: 56px;
+      height: 56px;
+      font-size: 18px;
+    }
+  }
+</style>
+
+<div class="version-switcher-bubble" id="versionSwitcher">
+  <!-- Toggle Button -->
+  <button class="version-toggle-btn" id="versionToggleBtn" onclick="toggleVersionPanel()">
+    <span id="currentVersionNum">1</span>
+    <span class="version-badge">3</span>
+  </button>
+
+  <!-- Panel -->
+  <div class="version-panel" id="versionPanel">
+    <div class="version-panel-header">
+      <div class="version-panel-title">Design Versions</div>
+      <button class="version-panel-close" onclick="closeVersionPanel()">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+          <path fill-rule="evenodd" d="M4.293 4.293a1 1 0 011.414 0L10 8.586l4.293-4.293a1 1 0 111.414 1.414L11.414 10l4.293 4.293a1 1 0 01-1.414 1.414L10 11.414l-4.293 4.293a1 1 0 01-1.414-1.414L8.586 10 4.293 5.707a1 1 0 010-1.414z" clip-rule="evenodd" />
+        </svg>
+      </button>
+    </div>
+
+    <div class="version-label">Select Version</div>
+    <div class="version-buttons">
+      <button class="version-btn" data-version="1" onclick="switchVersion(1)">V1</button>
+      <button class="version-btn" data-version="2" onclick="switchVersion(2)">V2</button>
+      <button class="version-btn" data-version="3" onclick="switchVersion(3)">V3</button>
+    </div>
+
+    <div class="version-divider"></div>
+
+    <button class="copy-url-btn" onclick="copyCurrentURL()" id="copyUrlBtn">
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+      </svg>
+      <span id="copyBtnText">Copy URL</span>
+    </button>
+  </div>
+</div>
+
+<script>
+  // Version switcher functionality
+  (function() {
+    const urlParams = new URLSearchParams(window.location.search);
+    const hasSwitcher = urlParams.has('switcher');
+
+    if (hasSwitcher) {
+      // Show switcher bubble
+      const switcher = document.getElementById('versionSwitcher');
+      switcher.classList.add('active');
+
+      // Get current version from URL or filename
+      let currentVersion = parseInt(urlParams.get('v') || '1', 10);
+
+      // Try to detect version from filename or path
+      // Matches both: index-v2.html (local) and /index-v2 or /-v2 (production)
+      const pathMatch = window.location.pathname.match(/-v([123])(?:\.html)?$/);
+      if (pathMatch) {
+        currentVersion = parseInt(pathMatch[1], 10);
+      }
+
+      // Update UI
+      updateActiveButton(currentVersion);
+      updateVersionNumber(currentVersion);
+    }
+
+    function updateActiveButton(version) {
+      document.querySelectorAll('.version-btn').forEach(btn => {
+        btn.classList.remove('active');
+        if (parseInt(btn.dataset.version) === version) {
+          btn.classList.add('active');
+        }
+      });
+    }
+
+    function updateVersionNumber(version) {
+      const numDisplay = document.getElementById('currentVersionNum');
+      if (numDisplay) {
+        numDisplay.textContent = version;
+      }
+    }
+
+    window.toggleVersionPanel = function() {
+      const panel = document.getElementById('versionPanel');
+      panel.classList.toggle('show');
+    };
+
+    window.closeVersionPanel = function() {
+      const panel = document.getElementById('versionPanel');
+      panel.classList.remove('show');
+    };
+
+    window.switchVersion = function(version) {
+      // Close panel
+      closeVersionPanel();
+
+      const currentPath = window.location.pathname;
+      let newPath;
+
+      if (currentPath.endsWith('.html')) {
+        // Already has .html - just swap the version
+        newPath = currentPath.replace(/(-v[123])?\.html$/, `-v${version}.html`);
+      } else if (currentPath.endsWith('/') || currentPath === '') {
+        // Ends with / or empty - add index-vX.html
+        newPath = `${currentPath}index-v${version}.html`;
+      } else {
+        // No extension, no trailing slash - add -vX.html
+        newPath = `${currentPath}-v${version}.html`;
+      }
+
+      // Preserve query parameters
+      const url = new URL(window.location);
+      url.pathname = newPath;
+      window.location.href = url.toString();
+    };
+
+    window.copyCurrentURL = function() {
+      // Get current page URL and only remove the 'switcher' query parameter
+      const url = new URL(window.location);
+      url.searchParams.delete('switcher');
+
+      // Keep the current filename (with -v1, -v2, -v3) intact
+      const cleanUrl = url.toString();
+
+      // Copy to clipboard
+      navigator.clipboard.writeText(cleanUrl).then(() => {
+        const btn = document.getElementById('copyUrlBtn');
+        const btnText = document.getElementById('copyBtnText');
+
+        // Show success state
+        btn.classList.add('copied');
+        btnText.textContent = 'Copied!';
+
+        // Reset after 2 seconds
+        setTimeout(() => {
+          btn.classList.remove('copied');
+          btnText.textContent = 'Copy URL';
+        }, 2000);
+      }).catch(err => {
+        console.error('Failed to copy URL:', err);
+        alert('Failed to copy URL to clipboard');
+      });
+    };
+
+    // Close panel when clicking outside
+    document.addEventListener('click', function(e) {
+      const panel = document.getElementById('versionPanel');
+      const toggleBtn = document.getElementById('versionToggleBtn');
+
+      if (panel && toggleBtn &&
+          !panel.contains(e.target) &&
+          !toggleBtn.contains(e.target) &&
+          panel.classList.contains('show')) {
+        closeVersionPanel();
+      }
+    });
+  })();
+</script>
+
+<script>
+  // Set current year in copyright footer
+  (function() {
+    const currentYear = new Date().getFullYear();
+    
+    // Function to replace copyright years in text
+    function updateCopyrightYear(text) {
+      // Match common copyright patterns: © 2024, Copyright © 2024, &copy; 2024, etc.
+      return text.replace(/(©|&copy;|Copyright\s+(©|&copy;))\s*\d{4}/gi, function(match) {
+        return match.replace(/\d{4}/, currentYear);
+      }).replace(/\d{4}\s+(©|&copy;)/g, currentYear + ' $1');
+    }
+    
+    // Update footer copyright year
+    const footer = document.querySelector('footer');
+    if (footer) {
+      // Update text content of footer
+      const walker = document.createTreeWalker(
+        footer,
+        NodeFilter.SHOW_TEXT,
+        null,
+        false
+      );
+      
+      let node;
+      while (node = walker.nextNode()) {
+        if (node.textContent.trim()) {
+          const updated = updateCopyrightYear(node.textContent);
+          if (updated !== node.textContent) {
+            node.textContent = updated;
+          }
+        }
+      }
+      
+      // Also update innerHTML for any HTML entities
+      const originalHTML = footer.innerHTML;
+      const updatedHTML = updateCopyrightYear(originalHTML);
+      if (updatedHTML !== originalHTML) {
+        footer.innerHTML = updatedHTML;
+      }
+    }
+    
+    // Also check for copyright in any element with class containing 'copyright' or 'footer'
+    document.querySelectorAll('[class*="copyright"], [class*="footer"]').forEach(function(el) {
+      if (el.textContent && (el.textContent.includes('©') || el.textContent.includes('Copyright'))) {
+        const updated = updateCopyrightYear(el.textContent);
+        if (updated !== el.textContent) {
+          el.textContent = updated;
+        }
+      }
+    });
+  })();
+</script>
+</body>
+</html>
